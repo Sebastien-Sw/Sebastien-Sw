@@ -11,8 +11,5 @@
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I am a car enthusiast, my favourite car is a BMW M4 Competition.
                 I watch Formula 1, WEC and WRC, and my favourite motorsport series is Formula 1, I follow Mclaren.
-
-
-<img alt="my stats" align="left" width="47%" src="https://github-readme-stats.vercel.app/api?username=Sebastien-Sw&show_icons=true&theme=github_dark_dimmed"/>
-
-<img alt="top langs" align="left" width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastien-Sw&layout=compact&theme=github_dark_dimmed"/>
+- 💾 Watch my repos, as I am currently working on multiple projects behind the scenes.
+     These include : my Linux dotfiles, my local AI setup, and my homelab!
